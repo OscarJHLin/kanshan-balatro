@@ -1,5 +1,5 @@
-:HL["/kanshan-balatro/_next/static/css/48473ca29cf01848.css","style"]
+:HL["/kanshan-balatro/_next/static/css/e9fdef35f3160584.css","style"]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":"learn","h":96,"c":"$Q3"}]]
 1:[["children",{"s":"play","h":96,"c":"$Q2"}]]
-0:{"b":"iQOLcZ6AXUVsP-EQ1ST1c","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"khB8_9FuzZZRsXOHAImA_","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
