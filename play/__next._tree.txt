@@ -1,0 +1,4 @@
+:HL["/kanshan-balatro/_next/static/css/bac109819617df71.css","style"]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"play","h":96,"c":"$Q2"}]]
+0:{"b":"US1qOrdB3XKmNX4QXkOvS","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" fill="none">
+  <defs>
+    <radialGradient id="glow" cx="50%" cy="45%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <circle cx="80" cy="80" r="72" fill="url(#glow)"/>
+  <!-- Ears -->
+  <path d="M44 62 L34 24 L66 44 Z" fill="#f8fafc" stroke="#cbd5e1" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M116 62 L126 24 L94 44 Z" fill="#f8fafc" stroke="#cbd5e1" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M44 54 L39 32 L58 45 Z" fill="#bae6fd"/>
+  <path d="M116 54 L121 32 L102 45 Z" fill="#bae6fd"/>
+  <!-- Head -->
+  <ellipse cx="80" cy="84" rx="46" ry="38" fill="#ffffff" stroke="#e2e8f0" stroke-width="3"/>
+  <!-- Cute Cheek Blush -->
+  <ellipse cx="52" cy="92" rx="7" ry="4" fill="#fda4af" opacity="0.55"/>
+  <ellipse cx="108" cy="92" rx="7" ry="4" fill="#fda4af" opacity="0.55"/>
+  <!-- Eyes -->
+  <circle cx="62" cy="80" r="5" fill="#0f172a"/>
+  <circle cx="98" cy="80" r="5" fill="#0f172a"/>
+  <circle cx="64" cy="78" r="1.8" fill="#ffffff"/>
+  <circle cx="100" cy="78" r="1.8" fill="#ffffff"/>
+  <!-- Nose & Smile -->
+  <polygon points="75,90 85,90 80,96" fill="#0f172a"/>
+  <path d="M72 99 Q80 106 88 99" stroke="#334155" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+  <!-- Scarf / Collar -->
+  <path d="M48 114 Q80 128 112 114 L106 132 Q80 142 54 132 Z" fill="#0ea5e9"/>
+  <text x="80" y="131" text-anchor="middle" fill="#ffffff" font-size="11" font-weight="bold" font-family="sans-serif">看山</text>
+</svg>

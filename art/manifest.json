@@ -1,0 +1,591 @@
+{
+  "version": 1,
+  "scenes": [
+    {
+      "id": "agent-lab",
+      "label": "智能体实验室",
+      "image": "/art/scenes/agent-lab.webp",
+      "keywords": [
+        "Agent",
+        "智能体",
+        "模型",
+        "算法",
+        "工具调用",
+        "工作流",
+        "代码"
+      ],
+      "scenarioIds": [
+        "ai-agent-mastery"
+      ],
+      "agentSelectable": true
+    },
+    {
+      "id": "debate-forum",
+      "label": "夜间辩场",
+      "image": "/art/scenes/debate-forum.webp",
+      "keywords": [
+        "热榜",
+        "热点",
+        "争议",
+        "观点",
+        "公共议题",
+        "社会",
+        "辩论"
+      ],
+      "scenarioIds": [
+        "zhihu-hot-debate"
+      ],
+      "agentSelectable": true
+    },
+    {
+      "id": "career-crossroads",
+      "label": "城市岔路",
+      "image": "/art/scenes/career-crossroads.webp",
+      "keywords": [
+        "职业",
+        "求职",
+        "职场",
+        "创业",
+        "大厂",
+        "跳槽",
+        "转行"
+      ],
+      "scenarioIds": [
+        "career-decision-2026"
+      ],
+      "agentSelectable": true
+    },
+    {
+      "id": "consumer-market",
+      "label": "选择夜市",
+      "image": "/art/scenes/consumer-market.webp",
+      "keywords": [
+        "经济学",
+        "消费",
+        "价格",
+        "购物",
+        "营销",
+        "账单",
+        "沉没成本"
+      ],
+      "scenarioIds": [
+        "behavioral-econ-anti-trap"
+      ],
+      "agentSelectable": true
+    },
+    {
+      "id": "indie-studio",
+      "label": "珠江工作室",
+      "image": "/art/scenes/indie-studio.webp",
+      "keywords": [
+        "独立开发",
+        "独立创作",
+        "开发者",
+        "付费",
+        "MVP",
+        "大湾区",
+        "产品",
+        "原型"
+      ],
+      "scenarioIds": [
+        "bay-indie-hacker-zero-to-one"
+      ],
+      "agentSelectable": true
+    },
+    {
+      "id": "conversation-room",
+      "label": "双椅茶室",
+      "image": "/art/scenes/conversation-room.webp",
+      "keywords": [
+        "沟通",
+        "关系",
+        "边界",
+        "课题分离",
+        "内耗",
+        "谈话",
+        "情绪"
+      ],
+      "scenarioIds": [
+        "eq-communication-anti-burnout"
+      ],
+      "agentSelectable": true
+    },
+    {
+      "id": "open-observatory",
+      "label": "开放观测室",
+      "image": "/art/scenes/open-observatory.webp",
+      "keywords": [
+        "通用",
+        "探索",
+        "学习",
+        "知识",
+        "研究"
+      ],
+      "scenarioIds": [],
+      "agentSelectable": true
+    },
+    {
+      "id": "knowledge-vault",
+      "label": "知识档案室",
+      "image": "/art/scenes/knowledge-vault.webp",
+      "keywords": [
+        "图鉴",
+        "回顾",
+        "档案",
+        "笔记"
+      ],
+      "scenarioIds": [],
+      "agentSelectable": false
+    }
+  ],
+  "cards": [
+    {
+      "id": "logic-blueprint",
+      "label": "结构蓝图",
+      "image": "/art/cards/logic-blueprint.webp",
+      "suit": "logic",
+      "keywords": [
+        "原理",
+        "拆解",
+        "定义",
+        "架构",
+        "结构",
+        "蓝图"
+      ]
+    },
+    {
+      "id": "logic-circuit",
+      "label": "分工电路",
+      "image": "/art/cards/logic-circuit.webp",
+      "suit": "logic",
+      "keywords": [
+        "工具",
+        "Agent",
+        "工作流",
+        "流程",
+        "调用",
+        "协作"
+      ]
+    },
+    {
+      "id": "logic-causal",
+      "label": "因果骨牌",
+      "image": "/art/cards/logic-causal.webp",
+      "suit": "logic",
+      "keywords": [
+        "因果",
+        "条件",
+        "前提",
+        "原因",
+        "逻辑",
+        "推理"
+      ]
+    },
+    {
+      "id": "logic-probability",
+      "label": "概率转盘",
+      "image": "/art/cards/logic-probability.webp",
+      "suit": "logic",
+      "keywords": [
+        "概率",
+        "统计",
+        "分布",
+        "随机",
+        "期望",
+        "模型"
+      ]
+    },
+    {
+      "id": "logic-risk",
+      "label": "风险灯格",
+      "image": "/art/cards/logic-risk.webp",
+      "suit": "logic",
+      "keywords": [
+        "风险",
+        "故障",
+        "校验",
+        "不确定",
+        "安全",
+        "边界"
+      ]
+    },
+    {
+      "id": "logic-time",
+      "label": "双槽沙漏",
+      "image": "/art/cards/logic-time.webp",
+      "suit": "logic",
+      "keywords": [
+        "时间",
+        "代价",
+        "资源",
+        "成本",
+        "长短期",
+        "顺序"
+      ]
+    },
+    {
+      "id": "logic-compare",
+      "label": "对照弹簧",
+      "image": "/art/cards/logic-compare.webp",
+      "suit": "logic",
+      "keywords": [
+        "对照",
+        "反事实",
+        "比较",
+        "基线",
+        "区分",
+        "对比"
+      ]
+    },
+    {
+      "id": "logic-system",
+      "label": "齿轮星仪",
+      "image": "/art/cards/logic-system.webp",
+      "suit": "logic",
+      "keywords": [
+        "系统",
+        "机制",
+        "循环",
+        "反馈",
+        "复利",
+        "组合"
+      ]
+    },
+    {
+      "id": "case-fieldnotes",
+      "label": "现场手册",
+      "image": "/art/cards/case-fieldnotes.webp",
+      "suit": "case",
+      "keywords": [
+        "见闻",
+        "现场",
+        "案例",
+        "实测",
+        "观察",
+        "笔记"
+      ]
+    },
+    {
+      "id": "case-prototype",
+      "label": "试作桌",
+      "image": "/art/cards/case-prototype.webp",
+      "suit": "case",
+      "keywords": [
+        "原型",
+        "产品",
+        "试作",
+        "实操",
+        "实验",
+        "独立开发"
+      ]
+    },
+    {
+      "id": "case-commute",
+      "label": "通勤车票",
+      "image": "/art/cards/case-commute.webp",
+      "suit": "case",
+      "keywords": [
+        "时间",
+        "通勤",
+        "日常",
+        "经历",
+        "生活",
+        "出行"
+      ]
+    },
+    {
+      "id": "case-ledger",
+      "label": "柜台账簿",
+      "image": "/art/cards/case-ledger.webp",
+      "suit": "case",
+      "keywords": [
+        "工资",
+        "账务",
+        "账单",
+        "定价",
+        "支出",
+        "预算"
+      ]
+    },
+    {
+      "id": "case-interview",
+      "label": "两椅访谈",
+      "image": "/art/cards/case-interview.webp",
+      "suit": "case",
+      "keywords": [
+        "面试",
+        "访谈",
+        "沟通",
+        "对话",
+        "招聘",
+        "客户"
+      ]
+    },
+    {
+      "id": "case-teamwork",
+      "label": "共作模型",
+      "image": "/art/cards/case-teamwork.webp",
+      "suit": "case",
+      "keywords": [
+        "团队",
+        "工作",
+        "协作",
+        "配合",
+        "交付",
+        "复盘"
+      ]
+    },
+    {
+      "id": "case-market",
+      "label": "市场摊位",
+      "image": "/art/cards/case-market.webp",
+      "suit": "case",
+      "keywords": [
+        "买卖",
+        "市场",
+        "消费",
+        "营收",
+        "增长",
+        "营销"
+      ]
+    },
+    {
+      "id": "case-aftermath",
+      "label": "金缮陶碗",
+      "image": "/art/cards/case-aftermath.webp",
+      "suit": "case",
+      "keywords": [
+        "失误",
+        "失败",
+        "返工",
+        "踩坑",
+        "恢复",
+        "教训"
+      ]
+    },
+    {
+      "id": "perspective-prism",
+      "label": "折光棱镜",
+      "image": "/art/cards/perspective-prism.webp",
+      "suit": "perspective",
+      "keywords": [
+        "视角",
+        "多方",
+        "立场",
+        "侧面",
+        "分歧",
+        "解释"
+      ]
+    },
+    {
+      "id": "perspective-debate",
+      "label": "相向讲台",
+      "image": "/art/cards/perspective-debate.webp",
+      "suit": "perspective",
+      "keywords": [
+        "争议",
+        "辩论",
+        "反方",
+        "论证",
+        "反驳",
+        "观点"
+      ]
+    },
+    {
+      "id": "perspective-scale",
+      "label": "两端天平",
+      "image": "/art/cards/perspective-scale.webp",
+      "suit": "perspective",
+      "keywords": [
+        "利弊",
+        "平衡",
+        "权衡",
+        "收益",
+        "公平",
+        "交换"
+      ]
+    },
+    {
+      "id": "perspective-mirror",
+      "label": "折纸镜",
+      "image": "/art/cards/perspective-mirror.webp",
+      "suit": "perspective",
+      "keywords": [
+        "换位",
+        "反思",
+        "复盘",
+        "反面",
+        "情绪",
+        "愿望"
+      ]
+    },
+    {
+      "id": "perspective-context",
+      "label": "嵌套取景",
+      "image": "/art/cards/perspective-context.webp",
+      "suit": "perspective",
+      "keywords": [
+        "背景",
+        "上下文",
+        "条件",
+        "环境",
+        "情境",
+        "语境"
+      ]
+    },
+    {
+      "id": "perspective-bridge",
+      "label": "两岸吊桥",
+      "image": "/art/cards/perspective-bridge.webp",
+      "suit": "perspective",
+      "keywords": [
+        "跨界",
+        "沟通",
+        "共识",
+        "分歧",
+        "关系",
+        "连接"
+      ]
+    },
+    {
+      "id": "perspective-bias",
+      "label": "偏光圆片",
+      "image": "/art/cards/perspective-bias.webp",
+      "suit": "perspective",
+      "keywords": [
+        "偏差",
+        "信息茧房",
+        "确认偏误",
+        "抽样",
+        "注意力",
+        "刻板"
+      ]
+    },
+    {
+      "id": "perspective-lens",
+      "label": "观察透镜",
+      "image": "/art/cards/perspective-lens.webp",
+      "suit": "perspective",
+      "keywords": [
+        "证据",
+        "核实",
+        "细节",
+        "证伪",
+        "核查",
+        "可信"
+      ]
+    },
+    {
+      "id": "action-checklist",
+      "label": "行动清单",
+      "image": "/art/cards/action-checklist.webp",
+      "suit": "action",
+      "keywords": [
+        "检查",
+        "行动",
+        "执行",
+        "清单",
+        "步骤",
+        "检查表"
+      ]
+    },
+    {
+      "id": "action-compass",
+      "label": "引路罗盘",
+      "image": "/art/cards/action-compass.webp",
+      "suit": "action",
+      "keywords": [
+        "方向",
+        "目标",
+        "定位",
+        "选择",
+        "判断",
+        "决定"
+      ]
+    },
+    {
+      "id": "action-experiment",
+      "label": "试验量瓶",
+      "image": "/art/cards/action-experiment.webp",
+      "suit": "action",
+      "keywords": [
+        "验证",
+        "试验",
+        "测试",
+        "对照",
+        "实践",
+        "假设"
+      ]
+    },
+    {
+      "id": "action-conversation",
+      "label": "茶桌对谈",
+      "image": "/art/cards/action-conversation.webp",
+      "suit": "action",
+      "keywords": [
+        "反馈",
+        "谈话",
+        "面谈",
+        "沟通",
+        "边界",
+        "追问"
+      ]
+    },
+    {
+      "id": "action-habit",
+      "label": "水渠踏石",
+      "image": "/art/cards/action-habit.webp",
+      "suit": "action",
+      "keywords": [
+        "习惯",
+        "节奏",
+        "坚持",
+        "积累",
+        "日常",
+        "练习"
+      ]
+    },
+    {
+      "id": "action-plan",
+      "label": "折叠路线",
+      "image": "/art/cards/action-plan.webp",
+      "suit": "action",
+      "keywords": [
+        "计划",
+        "路径",
+        "阶段",
+        "优先级",
+        "拆解",
+        "路线"
+      ]
+    },
+    {
+      "id": "action-lever",
+      "label": "铜柄杠杆",
+      "image": "/art/cards/action-lever.webp",
+      "suit": "action",
+      "keywords": [
+        "工具",
+        "效率",
+        "杠杆",
+        "自动",
+        "收益",
+        "策略"
+      ]
+    },
+    {
+      "id": "action-recovery",
+      "label": "修复工具盒",
+      "image": "/art/cards/action-recovery.webp",
+      "suit": "action",
+      "keywords": [
+        "恢复",
+        "补救",
+        "预防",
+        "维护",
+        "复盘",
+        "调整"
+      ]
+    }
+  ]
+}

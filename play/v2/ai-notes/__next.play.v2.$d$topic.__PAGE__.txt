@@ -1,0 +1,37 @@
+1:"$Sreact.fragment"
+2:I[6021,[],""]
+3:I[6897,[],""]
+e:"static/chunks/424-949f5b6bba512aec.js"
+f:"static/chunks/237-6f3d333bd5cb8ea3.js"
+10:"static/chunks/422-9914c62ad56db139.js"
+11:"static/chunks/670-543b3e3633958ac8.js"
+12:"static/chunks/805-b25a4ed6f44c9a26.js"
+13:"static/chunks/app/play/v2/%5Btopic%5D/page-fa2257ddf03166ba.js"
+14:I[767,["424","$e","237","$f","422","$10","670","$11","805","$12","642","$13"],"ReadingRoom"]
+17:"ViewportBoundary"
+18:I[3992,[],"$17"]
+19:"MetadataBoundary"
+1a:I[3992,[],"$19"]
+1b:"$Sreact.suspense"
+1c:I[1121,[],"IconMark"]
+:HL["/kanshan-balatro/_next/static/css/bac109819617df71.css","style"]
+5:X
+8:X
+8:C
+d:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L14",null,{"scenario":{"id":"ai-notes","title":"用 AI 整理笔记值不值得？","description":"笔记省了时间，内容就会更准确、更好记吗？","sceneArtId":"agent-lab","deck":[{"id":"ai-notes-1","title":"拆开两段耗时","summary":"分别算生成时长和核对时长。","suit":"logic","topic":"效率","chips":10,"artId":"logic-time"},{"id":"ai-notes-2","title":"用同一节课计时","summary":"从同一节课记录出发，分别计时整理与复核。","evidence":"同题计时","suit":"case","topic":"效率","chips":10,"artId":"case-prototype"},{"id":"ai-notes-3","title":"别只算生成时间","summary":"还要计入拷贝、核对和改写用时。","suit":"perspective","topic":"效率","chips":7,"artId":"perspective-bias"},{"id":"ai-notes-4","title":"给批注单独记时","summary":"下节课把原文核对单独计时。","suit":"action","topic":"效率","chips":8,"artId":"action-conversation"},{"id":"ai-notes-5","title":"先查原句再下结论","summary":"摘要只能解释能在原文找到的依据。","suit":"logic","topic":"准确性","chips":9,"artId":"logic-causal"},{"id":"ai-notes-6","title":"对照原文和摘要","summary":"把摘要的关键判断同原文段落逐一对照。","evidence":"原文核验","suit":"case","topic":"准确性","chips":8,"artId":"case-fieldnotes"},{"id":"ai-notes-7","title":"一条正确不能代表整篇","summary":"抽查一处没错，不能给其他内容背书。","suit":"perspective","topic":"准确性","chips":7,"artId":"perspective-prism"},{"id":"ai-notes-8","title":"抽查三个出处","summary":"挑三处影响结论的主张回查原文。","suit":"action","topic":"准确性","chips":8,"artId":"action-experiment"},{"id":"ai-notes-9","title":"合上笔记再回忆","summary":"能闭卷复述，才知道哪些信息记住了。","suit":"logic","topic":"复习","chips":10,"artId":"logic-blueprint"},{"id":"ai-notes-10","title":"一次闭卷复述记录","summary":"记下不看笔记时答得出和遗漏的要点。","suit":"case","topic":"复习","chips":9,"artId":"case-ledger"},{"id":"ai-notes-11","title":"看懂不等于记得","summary":"阅读时的顺畅感不能代替回忆测验。","suit":"perspective","topic":"复习","chips":7,"artId":"perspective-lens"},{"id":"ai-notes-12","title":"明天闭卷写三个要点","summary":"隔一天合上笔记，写下三个关键点。","evidence":"延迟闭卷","suit":"action","topic":"复习","chips":9,"artId":"action-checklist"},{"id":"ai-notes-13","title":"把节省的时间算出来","summary":"省下的整理时间减去核对成本。","suit":"logic","topic":"效率","chips":9,"artId":"logic-risk"},{"id":"ai-notes-14","title":"一条找不到的引用","summary":"记录一处可疑线索，仍需回原文核验。","evidence":"待核验线索","suit":"case","topic":"准确性","chips":9,"artId":"case-interview"},{"id":"ai-notes-15","title":"换题后还会吗","summary":"熟悉的原题答对，也可能记住了题面。","suit":"perspective","topic":"复习","chips":8,"artId":"perspective-scale"},{"id":"ai-notes-16","title":"两天后再测一次","summary":"隔两天闭卷复述并记下遗漏。","evidence":"延迟闭卷","suit":"action","topic":"复习","chips":10,"artId":"action-plan"}],"levels":[{"id":"ai-notes-1","name":"效率有多高","target":72,"questions":[{"id":"time","fromHand":2,"topic":"效率","prompt":"哪条材料能说明整理到底花了多久？","requirements":[{"suit":"case"}]}]},{"id":"ai-notes-2","name":"说得对不对","target":96,"questions":[{"id":"verify","fromHand":2,"topic":"准确性","prompt":"哪条案例核对过原文？还要指出为什么抽查一处不够。","requirements":[{"suit":"case","evidence":"原文核验"},{"suit":"perspective"}]}]},{"id":"ai-notes-3","name":"学会还是抄完","target":112,"questions":[{"id":"recall","fromHand":2,"topic":"复习","prompt":"拿出闭卷记录，并说清隔一天要怎么测。","requirements":[{"suit":"case"},{"suit":"action","evidence":"延迟闭卷"}]},{"id":"check","fromHand":3,"topic":"准确性","prompt":"怎么样核对结论？哪里又容易以偏概全？","requirements":[{"suit":"logic"},{"suit":"perspective"}]}]}]}}],null,"$L15"]}],"p":"$@16","v":null,"s":"$5"}}]]
+b:[["children",{"s":{"n":"topic","t":"d","k":"ai-notes","s":[]},"h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","template":["$","$L3",null,{}]}]]}],"p":"$@c","v":"$8","s":"$5"},"c":"$Qd"}]]
+9:[["children",{"s":"v2","h":262240,"d":{"r":["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","template":["$","$L3",null,{}]}]]}],"p":"$@a","v":"$8","s":"$5"},"c":"$Qb"}]]
+6:[["children",{"s":"play","h":262240,"d":{"r":["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","template":["$","$L3",null,{}]}]]}],"p":"$@7","v":"$8","s":"$5"},"c":"$Q9"}]]
+0:{"t":{"t":{"s":"","h":262224,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/kanshan-balatro/_next/static/css/bac109819617df71.css","precedence":"next"}]],["$","html",null,{"lang":"zh-CN","className":"h-full antialiased","children":["$","body",null,{"style":{"--material-paper":"url(\"/kanshan-balatro/art/study/paper.webp\")","--material-felt":"url(\"/kanshan-balatro/art/study/felt.webp\")","--material-ink":"url(\"/kanshan-balatro/art/study/ink.webp\")","--material-brass":"url(\"/kanshan-balatro/art/study/brass.webp\")"},"children":["$","$L2",null,{"parallelRouterKey":"children","template":["$","$L3",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]}]}]]}],"p":"$@4","v":null,"s":"$5"},"c":"$Q6"},"h":{"r":["$","$1","h",{"children":[null,["$","$L18",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1a",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1b",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"看山牌局 · 知乎黑客松 S3"}],["$","meta","1",{"name":"description","content":"和刘看山打一局。搭配四种策略花色完成三关挑战，把知乎问答收进知识图鉴。"}],["$","link","2",{"rel":"icon","href":"/kanshan-balatro/favicon.ico?7161ee1d105bc9c7","type":"image/x-icon","sizes":"48x48"}],["$","$L1c","3",{}]]}]}],null]}],null]}],"p":"$@1d","v":null,"s":"$5"}},"u":"$@1e","b":"US1qOrdB3XKmNX4QXkOvS"}
+1f:I[3992,[],"OutletBoundary"]
+15:["$","$L1f",null,{"children":["$","$1b",null,{"name":"Next.MetadataOutlet","children":"$@20"}]}]
+5:300
+20:null
+1e:true
+5:C
+c:"$undefined"
+a:"$undefined"
+7:"$undefined"
+4:"$undefined"
+1d:"$undefined"
+16:"$undefined"
