@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-05",
+  "source": "hacker-news",
+  "items": [
+    {
+      "scenarioId": "agent-lab",
+      "headline": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
+      "reason": "练习判断智能体的任务表现、失败记录和人工接管。",
+      "url": "https://news.ycombinator.com/item?id=50769052"
+    },
+    {
+      "scenarioId": "read-paper",
+      "headline": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
+      "reason": "练习从研究问题、方法和结果中理解一篇论文。",
+      "url": "https://news.ycombinator.com/item?id=50767519"
+    }
+  ]
+}
