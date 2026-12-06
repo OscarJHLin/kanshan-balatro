@@ -1,31 +1,31 @@
 1:"$Sreact.fragment"
-2:I[6021,[],""]
-3:I[6897,[],""]
-7:I[6348,[],"ClientPageRoot"]
-8:"static/chunks/424-d1ea1a64cce1d295.js"
-9:"static/chunks/237-6f3d333bd5cb8ea3.js"
-a:"static/chunks/652-67638eba370d62a3.js"
-b:"static/chunks/738-a6106c3702e54aae.js"
-c:"static/chunks/670-8d11b042a246f810.js"
-d:"static/chunks/784-13c58adf99cd6ba4.js"
-e:"static/chunks/app/play/page-ec7edca4114f3c7d.js"
-f:I[9942,["424","$8","237","$9","652","$a","738","$b","670","$c","784","$d","833","$e"],"default"]
-12:I[3992,[],"OutletBoundary"]
+2:I[6716,[],""]
+3:I[3802,[],""]
+7:I[1049,[],"ClientPageRoot"]
+8:"static/chunks/184-a443b0423d0a6d1e.js"
+9:"static/chunks/703-9624d0fc6e7021d6.js"
+a:"static/chunks/342-b2aa4a5c9e466b7e.js"
+b:"static/chunks/477-58a9c4b94cd6f298.js"
+c:"static/chunks/138-0de397307eca442d.js"
+d:"static/chunks/639-dd5e08dc18eb0908.js"
+e:"static/chunks/app/play/page-340f22c0f83612c8.js"
+f:I[8420,["184","$8","703","$9","342","$a","477","$b","138","$c","639","$d","833","$e"],"default"]
+12:I[41,[],"OutletBoundary"]
 13:"$Sreact.suspense"
 15:"ViewportBoundary"
-16:I[3992,[],"$15"]
+16:I[41,[],"$15"]
 18:"MetadataBoundary"
-19:I[3992,[],"$18"]
-1b:I[8215,[],"default",1]
+19:I[41,[],"$18"]
+1b:I[4424,[],"default",1]
 :HL["/kanshan-balatro/_next/static/css/a80b04e2124b3800.css","style"]
 5:X
 6:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":[["$","$L7",null,{"Component":"$f","serverProvidedParams":{"searchParams":{},"params":{},"promises":["$@10","$@11"]}}],null,["$","$L12",null,{"children":["$","$13",null,{"name":"Next.MetadataOutlet","children":"$@14"}]}]]}],"p":false,"v":null}}]]
 4:[["children",{"s":"play","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L3",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q6"}]]
-0:{"P":null,"c":["","play",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/kanshan-balatro/_next/static/css/a80b04e2124b3800.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"zh-CN","className":"h-full antialiased","children":["$","body",null,{"style":{"--material-paper":"url(\"/kanshan-balatro/art/study/paper.webp\")","--material-felt":"url(\"/kanshan-balatro/art/study/felt.webp\")","--material-ink":"url(\"/kanshan-balatro/art/study/ink.webp\")","--material-brass":"url(\"/kanshan-balatro/art/study/brass.webp\")"},"children":["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L3",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]}]]}],"p":false,"v":null},"c":"$Q4"},"h":{"r":["$","$1","h",{"children":[null,["$","$L16",null,{"children":"$L17"}],["$","$L19",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$13",null,{"name":"Next.Metadata","children":"$L1a"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1b",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"p6oQLRy4D740kvK-Rzw3j"}
+0:{"P":null,"c":["","play",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/kanshan-balatro/_next/static/css/a80b04e2124b3800.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"zh-CN","className":"h-full antialiased","children":["$","body",null,{"style":{"--material-paper":"url(\"/kanshan-balatro/art/study/paper.webp\")","--material-felt":"url(\"/kanshan-balatro/art/study/felt.webp\")","--material-ink":"url(\"/kanshan-balatro/art/study/ink.webp\")","--material-brass":"url(\"/kanshan-balatro/art/study/brass.webp\")"},"children":["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L3",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]}]]}],"p":false,"v":null},"c":"$Q4"},"h":{"r":["$","$1","h",{"children":[null,["$","$L16",null,{"children":"$L17"}],["$","$L19",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$13",null,{"name":"Next.Metadata","children":"$L1a"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1b",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"Uz1dmr8CE4S-qocQih9Ca"}
 5:C
 10:{}
 11:"$6:0:1:d:r:props:children:0:props:serverProvidedParams:params"
 17:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
-1c:I[1121,[],"IconMark"]
+1c:I[7948,[],"IconMark"]
 14:null
 1a:[["$","title","0",{"children":"看山牌局 · 知乎黑客松 S3"}],["$","meta","1",{"name":"description","content":"和刘看山打一局。搭配四种策略花色完成三关挑战，把知乎问答收进知识图鉴。"}],["$","link","2",{"rel":"icon","href":"/kanshan-balatro/favicon.ico?7161ee1d105bc9c7","type":"image/x-icon","sizes":"48x48"}],["$","$L1c","3",{}]]

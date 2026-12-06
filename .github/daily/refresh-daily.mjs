@@ -9,50 +9,25 @@ const MAX_FUTURE_MS = 5 * 60 * 1000;
 const HEADLINE_LIMIT = 48;
 const CONCURRENCY = 8;
 
-// A match recommends an existing independently written game about the same skill.
-// It does not claim that the game describes or verifies the linked article.
+// Only recommend reviewed games. The linked discussion is context for the exercise.
 const rules = [
   {
-    scenarioId: "ai-notes",
-    matches: (title) => (/\b(?:ais?|llm|chatgpt|language model|generative ai)\b/i.test(title) || /人工智能|智能体/.test(title))
-      && (/\b(?:notes?|note-taking|summari[sz](?:e|ing|ation)|study notes?)\b/i.test(title) || /笔记|摘要|总结/.test(title)),
-    reason: "练习比较笔记的整理时间、准确性和记忆效果。",
+    scenarioId: "lhopital-rule",
+    matches: (title) => /洛必达(?:法则|规则)|\bl[’']?h[oô]pital(?:[’']s)?\s+rule\b/i.test(title),
+    reason: "用自拟例题检验什么情况下能用洛必达法则。",
   },
   {
-    scenarioId: "agent-lab",
-    matches: (title) => (/\b(?:ais?|artificial intelligence|llm|language models?)\b/i.test(title) || /人工智能|智能体/.test(title))
-      && (/\b(?:agents?|benchmark(?:s|ing)?|evals?|evaluation(?:s)?)\b/i.test(title) || /智能体|基准测试|评测/.test(title)),
-    reason: "练习判断智能体的任务表现、失败记录和人工接管。",
+    scenarioId: "simpsons-paradox",
+    matches: (title) => /辛普森(?:悖论|佯谬)|\bsimpson(?:[’']s)? paradox\b/i.test(title),
+    reason: "用自拟数据算一遍组内、合并比例，看看什么时候会反转。",
   },
   {
-    scenarioId: "read-paper",
-    matches: (title) => (/\b(?:paper|scientific stud(?:y|ies)|research paper|researchers?)\b/i.test(title)
-      && /\b(?:ai|openai|math(?:ematics|ematical)?|science|scientific|stud(?:y|ies)|research|computer science|physics|biology)\b/i.test(title))
-      || (/论文|研究/.test(title) && /人工智能|智能体|数学|科学|物理|生物|实验/.test(title))
-      || (/(?:学术|毕业|科研)论文/.test(title) && /研究空白|研究问题|研究方法|研究结论|对照实验|摘要|论证/.test(title)),
-    reason: "练习从研究问题、方法和结果中理解一篇论文。",
-  },
-  {
-    scenarioId: "indie-product",
-    matches: (title) => /\b(?:solo|indie|independent)\b/i.test(title)
-      && /\b(?:founder|developer|product|startup|business|built|build(?:ing)?)\b/i.test(title),
-    reason: "练习判断一个人做产品时先验证什么。",
-  },
-  {
-    scenarioId: "read-chart",
-    matches: (title) => (/\b(?:chart|graph|statistics|statistical data)\b/i.test(title)
-      && /\b(?:misleading|interpreting|interpretation|misread|bias|sample|sample size)\b/i.test(title))
-      || (/(?:同比|环比)/.test(title) && /\d+\s*[%％]/.test(title)
-        && /(?:如何|怎么)(?:解读|理解|比较)|统计口径|分母|样本量/.test(title)),
-    reason: "练习检查图表的样本、比较口径和时间范围。",
-  },
-  {
-    scenarioId: "public-claim",
-    matches: (title) => /传闻|网传|流传|辟谣/.test(title) && /误传|原文|原话|核实|查证|求证|出处|断章取义/.test(title),
-    reason: "练习把传闻和原始出处分开，核对陈述的时间线。",
+    scenarioId: "chart-growth-study",
+    matches: (title) => /(?:同比|环比)|\b(?:year|month)[- ](?:on|over)[- ](?:year|month)\b/i.test(title)
+      && /\d+\s*[%％]/.test(title) && /(?:解读|理解|比较|增长|下降|上升)|\b(?:growth|increase|decline|fell|rose)\b/i.test(title),
+    reason: "用自拟数字练习判断增幅和比较基期。",
   },
 ];
-
 const blocked = /\b(?:attack(?:s|ed|ing)?|breach(?:es|ed)?|hacks?|hacked|hacking|jailbreak(?:s|ing)?|exploit(?:s|ed|ing)?|vulnerabilit(?:y|ies)|malware|ransomware|violence|murder|suicide|sexual|porn(?:ography)?|war|terror(?:ism|ist)?)\b|攻击|漏洞|越狱|勒索|凶杀|自杀|色情|战争|恐怖袭击/i;
 
 function zhihuUrl(value) {
