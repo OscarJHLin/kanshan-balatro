@@ -28,7 +28,8 @@ const rules = [
     scenarioId: "read-paper",
     matches: (title) => (/\b(?:paper|scientific stud(?:y|ies)|research paper|researchers?)\b/i.test(title)
       && /\b(?:ai|openai|math(?:ematics|ematical)?|science|scientific|stud(?:y|ies)|research|computer science|physics|biology)\b/i.test(title))
-      || (/论文|研究/.test(title) && /人工智能|智能体|数学|科学|物理|生物|实验/.test(title)),
+      || (/论文|研究/.test(title) && /人工智能|智能体|数学|科学|物理|生物|实验/.test(title))
+      || (/(?:学术|毕业|科研)论文/.test(title) && /研究空白|研究问题|研究方法|研究结论|对照实验|摘要|论证/.test(title)),
     reason: "练习从研究问题、方法和结果中理解一篇论文。",
   },
   {
@@ -39,9 +40,16 @@ const rules = [
   },
   {
     scenarioId: "read-chart",
-    matches: (title) => /\b(?:chart|graph|statistics|statistical data)\b/i.test(title)
-      && /\b(?:misleading|interpreting|interpretation|misread|bias|sample|sample size)\b/i.test(title),
+    matches: (title) => (/\b(?:chart|graph|statistics|statistical data)\b/i.test(title)
+      && /\b(?:misleading|interpreting|interpretation|misread|bias|sample|sample size)\b/i.test(title))
+      || (/(?:同比|环比)/.test(title) && /\d+\s*[%％]/.test(title)
+        && /(?:如何|怎么)(?:解读|理解|比较)|统计口径|分母|样本量/.test(title)),
     reason: "练习检查图表的样本、比较口径和时间范围。",
+  },
+  {
+    scenarioId: "public-claim",
+    matches: (title) => /传闻|网传|流传|辟谣/.test(title) && /误传|原文|原话|核实|查证|求证|出处|断章取义/.test(title),
+    reason: "练习把传闻和原始出处分开，核对陈述的时间线。",
   },
 ];
 
@@ -53,7 +61,7 @@ function zhihuUrl(value) {
     const question = ["zhihu.com", "www.zhihu.com"].includes(url.hostname)
       && /^\/question\/\d+(?:\/answer\/\d+)?\/?$/.test(url.pathname);
     const article = url.hostname === "zhuanlan.zhihu.com" && /^\/p\/\d+\/?$/.test(url.pathname);
-    return url.protocol === "https:" && !url.username && !url.password && (question || article)
+    return url.protocol === "https:" && !url.username && !url.password && !url.port && (question || article)
       ? `${url.origin}${url.pathname.replace(/\/$/, "")}` : null;
   } catch {
     return null;
@@ -99,14 +107,22 @@ async function getJson(url, fetchImpl) {
   return response.json();
 }
 
+class ZhihuHotListError extends Error {}
+
 export async function fetchZhihu(secret, fetchImpl = fetch, now = Date.now()) {
   const response = await fetchImpl("https://developer.zhihu.com/api/v1/content/hot_list?Limit=30", {
-    headers: { Accept: "application/json", Authorization: `Bearer ${secret}`, "X-Request-Timestamp": String(Math.floor(now / 1000)) },
+    headers: {
+      Accept: "application/json",
+      "Content-Type": "application/json",
+      Authorization: `Bearer ${secret}`,
+      "X-Request-Timestamp": String(Math.floor(now / 1000)),
+    },
     redirect: "error", signal: AbortSignal.timeout(10000),
   });
-  if (!response.ok) throw new Error(`Zhihu hot list returned HTTP ${response.status}`);
+  if (!response.ok) throw new ZhihuHotListError(`HTTP ${response.status}`);
   const payload = await response.json();
-  if (payload?.Code !== 0 || !Array.isArray(payload?.Data?.Items)) throw new Error("Zhihu hot list returned an invalid response");
+  if (Number.isInteger(payload?.Code) && payload.Code !== 0) throw new ZhihuHotListError(`API code ${payload.Code}`);
+  if (payload?.Code !== 0 || !Array.isArray(payload?.Data?.Items)) throw new ZhihuHotListError("unexpected response format");
   return payload.Data.Items.map((item) => ({
     type: "story", title: item?.Title, url: item?.Url, time: Math.floor(now / 1000),
   }));
@@ -137,16 +153,20 @@ export async function fetchStories(fetchImpl = fetch) {
   return stories;
 }
 
-export async function refreshDaily(output, { fetchImpl = fetch, now = Date.now(), zhihuSecret = process.env.ZHIHU_ACCESS_SECRET?.trim() } = {}) {
+export async function refreshDaily(output, {
+  fetchImpl = fetch, now = Date.now(), zhihuSecret = process.env.ZHIHU_ACCESS_SECRET?.trim(), reportFallback,
+} = {}) {
   let source = "hacker-news";
   let stories;
   if (zhihuSecret) {
     try {
       stories = await fetchZhihu(zhihuSecret, fetchImpl, now);
       source = "zhihu";
-    } catch {
-      // The public source remains available when Zhihu is temporarily unavailable.
+    } catch (error) {
+      reportFallback?.(error instanceof ZhihuHotListError ? error.message : "network error or unreadable response");
     }
+  } else {
+    reportFallback?.("ZHIHU_ACCESS_SECRET is missing");
   }
   if (!stories) stories = await fetchStories(fetchImpl);
   const result = { date: shanghaiDate(now), source, items: selectDaily(stories, now, source) };
@@ -163,8 +183,10 @@ export async function refreshDaily(output, { fetchImpl = fetch, now = Date.now()
 
 if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1])).href) {
   try {
-    const result = await refreshDaily(process.argv[2] || "public/daily-challenges.json");
-    console.log(`Refreshed ${result.date}: ${result.items.length} matched games`);
+    const result = await refreshDaily(process.argv[2] || "public/daily-challenges.json", {
+      reportFallback: (reason) => console.warn(`Using Hacker News fallback: Zhihu hot list unavailable (${reason})`),
+    });
+    console.log(`Refreshed ${result.date} from ${result.source}: ${result.items.length} matched games`);
   } catch (error) {
     console.error("Daily refresh failed:", error instanceof Error ? error.message : error);
     process.exitCode = 1;
